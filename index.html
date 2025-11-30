@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: gainsboro;
+    }
+
+    header {
+        background-color: rgb(0, 0, 71);
+        height: 5em;
+    }
+
+    /* nav{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    } */
+
+    ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 25px;
+        gap: 20px;
+        list-style: none;
+    }
+
+    ul li {
+        font-size: 1.5em;
+        color: white;
+        font-weight: 900;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 20px;
+        margin-top: 10em;
+    }
+
+    h1 {
+        font-size: 4em;
+        color: rgb(0, 0, 68);
+        font-weight: 900;
+    }
+
+    p {
+        font-size: 1.5em;
+        padding-top: 10px;
+    }
+</style>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+                <li>Gallery</li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Grade Calculator</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo ea quos quis quibusdam corrupti sint
+            accusantium pariatur voluptates libero. Quia voluptatibus numquam tenetur molestias facilis quisquam vero
+            sit nam illo!</p>
+    </div>
+
+
+    <script type="module">
+        let marks = prompt("Enter your marks (0-100):");
+
+        if (marks === "" || marks === null) {
+            alert("Please enter marks!");
+        }
+        else {
+            marks = Number(marks);
+
+            if (marks < 0 || marks > 100) {
+                alert("Invalid Marks! Enter between 0 to 100.");
+            }
+            else if (marks >= 90) {
+                alert("Grade: A+");
+            }
+            else if (marks >= 80) {
+                alert("Grade: A");
+            }
+            else if (marks >= 70) {
+                alert("Grade: B");
+            }
+            else if (marks >= 60) {
+                alert("Grade: C");
+            }
+            else if (marks >= 50) {
+                alert("Grade: D");
+            }
+            else {
+                alert("Grade: Fail");
+            }
+        }
+
+    </script>
+</body>
+
+</html>
